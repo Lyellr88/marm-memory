@@ -2496,3 +2496,5 @@ Existing installs should run `marm-mcp-server --rechunk` once, with MARM stopped
 - All mentions of auto-save or speculative memory behavior
 
 </details>
+
+# s3-ext
