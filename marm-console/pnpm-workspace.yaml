@@ -25,7 +25,7 @@ catalog:
   react-dom: 19.3.0
   tailwind-merge: ^3.7.0
   tailwindcss: ^4.3.3
-  vite: ^8.3.3
+  vite: ^8.3.7
   wouter: ^3.13.0
 
 autoInstallPeers: false
